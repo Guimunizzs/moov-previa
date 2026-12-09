@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Moov Fisioterapia e Performance | Avaliação e fisioterapia esportiva</title>
+<meta name="description" content="Fisioterapia esportiva que mede antes de tratar: avaliação de força, mobilidade e equilíbrio, reabilitação, pilates e prevenção de lesões. Equipe Moov.">
+<meta property="og:title" content="Moov Fisioterapia e Performance">
+<meta property="og:description" content="Antes de tratar, a gente mede. Avaliação completa, plano por escrito e retorno ao esporte com dados.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","name":"Moov Fisioterapia e Performance","medicalSpecialty":"PhysicalTherapy","description":"Fisioterapia esportiva, reabilitação, pilates e prevenção de lesões.","url":"https://moov-fisioterapia.vercel.app"}</script>
+<style>
+:root{--paper:#FFFFFF;--ink:#1C1D20;--steel:#5E6670;--grid:#E4E7EB;--grid-2:#F4F5F7;--or:#F25C05;--or-soft:#FFF1E8;--or-ink:#B84300;
+--disp:"Archivo",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--disp);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+h1,h2,h3{font-family:var(--disp);font-stretch:118%;letter-spacing:-.02em;line-height:1.02;margin:0}
+h1{font-size:clamp(42px,5.2vw,74px);font-weight:800}
+h2{font-size:clamp(32px,3.8vw,52px);font-weight:800}
+h3{font-size:21px;font-weight:700;font-stretch:108%;letter-spacing:-.01em;line-height:1.2}
+p{margin:0}
+.mono{font-family:var(--mono);font-size:13px;letter-spacing:.01em;color:var(--steel)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:background .2s,transform .2s}
+.btn--or{background:var(--or);color:#1C1D20}.btn--or:hover{background:#FF7424}
+.btn--line{border-color:var(--ink)}.btn--line:hover{background:var(--ink);color:#fff}
+/* topo */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--grid)}
+.top__in{max-width:1320px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:24px}
+.top__logo img{height:40px;width:auto}
+.top__meta{display:flex;gap:28px;margin-left:auto}
+.top__meta span b{display:block;font-family:var(--disp);font-size:14px;color:var(--ink);font-weight:600}
+/* estrutura de laudo */
+.doc{max-width:1320px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:56px}
+main{min-width:0}
+.toc{position:sticky;top:88px;align-self:start;padding:40px 0;max-height:calc(100vh - 88px);overflow:auto}
+.toc ol{list-style:none;margin:14px 0 0;padding:0;border-left:2px solid var(--grid)}
+.toc a{display:flex;gap:12px;padding:7px 0 7px 16px;margin-left:-2px;border-left:2px solid transparent;text-decoration:none;font-size:14px;color:var(--steel);transition:color .2s,border-color .2s}
+.toc a span{font-family:var(--mono);font-size:12px;min-width:20px}
+.toc a:hover{color:var(--ink)}.toc a.on{color:var(--ink);border-color:var(--or);font-weight:600}
+.sec{padding:88px 0;border-bottom:1px solid var(--grid)}
+.sec__n{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.sec__n i{flex:1;height:1px;background:var(--grid)}
+.lead{font-size:19px;color:var(--steel);max-width:62ch;margin-top:18px}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding-top:64px}
+.hero h1 .l2{color:var(--or)}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero__facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:44px;border-top:1px solid var(--grid)}
+.hero__facts div{padding:16px 16px 0 0}
+.hero__facts b{display:block;font-size:15px;font-weight:700;line-height:1.3;margin-top:4px}
+.radar-card{border:1px solid var(--grid);border-radius:18px;padding:22px 22px 18px;background:linear-gradient(var(--grid-2) 1px,transparent 1px) 0 0/22px 22px,linear-gradient(90deg,var(--grid-2) 1px,#fff 1px) 0 0/22px 22px}
+.radar-card header{display:flex;justify-content:space-between;align-items:baseline}
+.radar svg{width:100%;height:auto;overflow:visible}
+.radar .g{fill:none;stroke:#D5D9DE}.radar .ax{stroke:#D5D9DE}
+.radar .area{fill:rgba(242,92,5,.14);stroke:var(--or);stroke-width:2.5;stroke-linejoin:round}
+.radar .area{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 1.8s .4s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.radar .dot{fill:#fff;stroke:var(--or);stroke-width:2.5}
+.radar button{all:unset}
+.radar .lbl{font:600 13px var(--disp);fill:var(--steel);cursor:pointer;transition:fill .2s}
+.radar .lbl.on,.radar .lbl:hover{fill:var(--ink)}
+.radar .hit{fill:transparent;cursor:pointer}
+.radar .hit:focus-visible{outline:none;stroke:var(--or);stroke-width:2}
+.radar-info{margin-top:8px;padding:14px 16px;border-radius:12px;background:var(--ink);color:#fff;min-height:96px}
+.radar-info b{font-size:17px}.radar-info p{color:#C9CDD3;font-size:15px;margin-top:4px}
+/* 3 perguntas */
+.ask{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:40px;border:1px solid var(--grid);border-radius:16px;overflow:hidden}
+.ask div{padding:28px;border-right:1px solid var(--grid)}.ask div:last-child{border-right:0}
+.ask h3{font-size:26px;margin:10px 0 10px}
+/* protocolo */
+.proto{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:44px;counter-reset:p}
+.proto li{list-style:none;padding:20px 18px 0 0;border-top:3px solid var(--grid);position:relative}
+.proto li::before{content:"";position:absolute;top:-8px;left:0;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--or)}
+.proto li.done{border-top-color:var(--or)}
+.proto h3{margin:10px 0 6px}.proto p{font-size:15px;color:var(--steel)}
+.proto-photo{margin-top:40px;display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:stretch}
+.proto-photo figure{margin:0;border-radius:16px;overflow:hidden;position:relative;min-height:340px}
+.proto-photo img{width:100%;height:100%;object-fit:cover}
+.proto-photo figcaption{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:8px;padding:6px 10px}
+.sheet{border:1px solid var(--grid);border-radius:16px;padding:24px;font-size:15px}
+.sheet dl{margin:14px 0 0;display:grid;grid-template-columns:auto 1fr;gap:10px 18px}
+.sheet dt{font-family:var(--mono);font-size:12.5px;color:var(--steel);padding-top:2px}
+.sheet dd{margin:0;border-bottom:1px dashed var(--grid);padding-bottom:8px}
+/* tabela de condições */
+.table-wrap{margin-top:40px;overflow-x:auto;border:1px solid var(--grid);border-radius:16px}
+table{width:100%;border-collapse:collapse;min-width:720px;font-size:15.5px}
+th{text-align:left;font-family:var(--mono);font-weight:500;font-size:12.5px;color:var(--steel);padding:14px 18px;background:var(--grid-2);border-bottom:1px solid var(--grid)}
+td{padding:16px 18px;border-bottom:1px solid var(--grid);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:700;width:26%}
+tbody tr{transition:background .15s}tbody tr:hover{background:var(--or-soft)}
+/* modalidades */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.chips span{padding:10px 16px;border:1px solid var(--grid);border-radius:999px;font-weight:600;font-size:15px}
+.chips span:nth-child(3n+1){border-color:var(--or);background:var(--or-soft)}
+/* duas colunas com foto */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;margin-top:8px}
+.split figure{margin:0;border-radius:16px;overflow:hidden;aspect-ratio:4/5}
+.split img{width:100%;height:100%;object-fit:cover}
+.ticks{list-style:none;padding:0;margin:24px 0 0}
+.ticks li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--grid)}
+.ticks li::before{content:"";flex:none;width:18px;height:10px;margin-top:8px;border-left:3px solid var(--or);border-bottom:3px solid var(--or);transform:rotate(-45deg)}
+.pill-note{display:inline-block;margin-top:22px;padding:8px 14px;border-radius:8px;background:var(--grid-2);font-size:14px;color:var(--steel)}
+/* beira de quadra */
+.band{position:relative;border-radius:18px;overflow:hidden;margin-top:32px;min-height:420px;display:flex;align-items:flex-end}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(20,20,22,.85))}
+.band__txt{position:relative;z-index:1;color:#fff;padding:32px;max-width:640px}
+.band__txt p{color:#D9DCE0;margin-top:10px}
+/* assinaturas */
+.signs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.sign{border:1px solid var(--grid);border-radius:16px;padding:20px;display:flex;flex-direction:column}
+.sign__ph{width:88px;height:88px;border-radius:12px;overflow:hidden;background:var(--grid-2)}
+.sign__ph img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.sign__line{margin-top:28px;border-top:1.5px solid var(--ink);padding-top:10px}
+.sign__line b{display:block;font-size:17px}
+.sign ul{margin:12px 0 0;padding-left:18px;font-size:14px;color:var(--steel)}
+.sign .tbd{color:var(--or-ink)}
+/* primeira consulta */
+.bring{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
+.bring div{background:var(--grid-2);border-radius:14px;padding:20px}
+.bring svg{width:28px;height:28px;stroke:var(--or);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bring b{display:block;margin-top:10px}.bring p{font-size:14.5px;color:var(--steel);margin-top:4px}
+/* faq */
+.faq{margin-top:32px;border-top:1px solid var(--grid)}
+.faq details{border-bottom:1px solid var(--grid)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font-weight:700;font-size:18px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:6px;top:28px;width:12px;height:12px;border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(45deg);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(-135deg);top:32px}
+.faq p{padding:0 40px 22px 0;color:var(--steel);max-width:70ch}
+/* agendar */
+.book{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;margin-top:36px}
+.form{border:2px solid var(--ink);border-radius:18px;padding:28px}
+.form label{display:block;font-family:var(--mono);font-size:12.5px;color:var(--steel);margin:16px 0 6px}
+.form label:first-of-type{margin-top:0}
+.form input,.form select{width:100%;min-height:48px;border:1px solid #C9CED4;border-radius:10px;padding:0 14px;font:inherit;background:#fff}
+.form .btn{margin-top:22px;width:100%;justify-content:center}
+.form small{display:block;margin-top:10px;color:var(--steel);font-size:13px}
+.info{background:var(--ink);color:#fff;border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:18px}
+.info .mono{color:#9BA3AD}.info b{font-size:18px}
+footer{background:var(--grid-2);margin-top:0}
+.foot{max-width:1320px;margin:0 auto;padding:36px 28px;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center;font-size:14px;color:var(--steel)}
+.foot img{height:34px;width:auto}
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.35)}
+.wa svg{width:30px;height:30px;fill:#fff}
+@media (max-width:1040px){.doc{grid-template-columns:1fr;gap:0}.toc{position:sticky;top:64px;z-index:15;background:#fff;padding:8px 0;max-height:none;border-bottom:1px solid var(--grid)}
+.toc>.mono{display:none}.toc ol{display:flex;overflow-x:auto;border-left:0;margin:0;gap:4px;scrollbar-width:none}.toc a{white-space:nowrap;border-left:0;border-bottom:2px solid transparent;padding:8px 10px;margin:0}.toc a.on{border-color:var(--or)}
+.hero,.split,.book,.proto-photo{grid-template-columns:1fr}.proto{grid-template-columns:1fr 1fr}.signs{grid-template-columns:1fr}.bring{grid-template-columns:1fr 1fr}.ask{grid-template-columns:1fr}.ask div{border-right:0;border-bottom:1px solid var(--grid)}.top__meta{display:none}}
+@media (max-width:640px){table{min-width:0}table,tbody,tr,td{display:block}thead{display:none}tr{padding:14px 16px;border-bottom:1px solid var(--grid)}td{padding:4px 0;border:0;width:auto!important}td:first-child{font-size:18px;margin-bottom:6px}td:not(:first-child)::before{content:attr(data-l);display:block;font-family:var(--mono);font-size:12px;color:var(--steel)}}
+@media (max-width:560px){.proto,.bring{grid-template-columns:1fr}.hero__facts{grid-template-columns:1fr}.sec{padding:64px 0}.top__in{padding:10px 18px}.doc{padding:0 18px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.radar .area{stroke-dashoffset:0}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top__in">
+    <a class="top__logo" href="#inicio" aria-label="Moov Fisioterapia e Performance, início"><img src="../img/logo.png" alt="Moov Fisioterapia e Performance" width="93" height="40"></a>
+    <div class="top__meta mono" aria-hidden="true">
+      <span>Especialidade<b>Fisioterapia esportiva</b></span>
+      <span>Atendimento<b>Clínica e eventos</b></span>
+    </div>
+    <a class="btn btn--or" href="#agendar">Agendar avaliação</a>
+  </div>
+</header>
+
+<div class="doc">
+  <nav class="toc" aria-label="Sumário da página">
+    <span class="mono">Sumário</span>
+    <ol>
+      <li><a href="#inicio"><span>01</span>Avaliação</a></li>
+      <li><a href="#resposta"><span>02</span>O que você descobre</a></li>
+      <li><a href="#protocolo"><span>03</span>Protocolo</a></li>
+      <li><a href="#condicoes"><span>04</span>O que tratamos</a></li>
+      <li><a href="#modalidades"><span>05</span>Modalidades</a></li>
+      <li><a href="#pilates"><span>06</span>Pilates e prevenção</a></li>
+      <li><a href="#base"><span>07</span>Atletas de base</a></li>
+      <li><a href="#eventos"><span>08</span>Eventos</a></li>
+      <li><a href="#equipe"><span>09</span>Equipe</a></li>
+      <li><a href="#consulta"><span>10</span>Primeira consulta</a></li>
+      <li><a href="#duvidas"><span>11</span>Dúvidas</a></li>
+      <li><a href="#agendar"><span>12</span>Agendar</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <section class="sec hero" id="inicio">
+      <div>
+        <p class="mono">01 Avaliação de movimento</p>
+        <h1 style="margin-top:18px">Antes de tratar, <span class="l2">a gente mede.</span></h1>
+        <p class="lead">Força, mobilidade, equilíbrio e dor avaliados na primeira consulta. Você sai sabendo o que está acontecendo, o que vamos fazer e quando volta ao treino.</p>
+        <div class="hero__cta">
+          <a class="btn btn--or" href="#agendar">Agendar avaliação</a>
+          <a class="btn btn--line" href="#protocolo">Ver como funciona</a>
+        </div>
+        <div class="hero__facts">
+          <div><span class="mono">Equipe</span><b>3 fisioterapeutas</b></div>
+          <div><span class="mono">Formação</span><b>Mestrado em Ciências do Movimento</b></div>
+          <div><span class="mono">Onde</span><b>Na clínica e em eventos esportivos</b></div>
+        </div>
+      </div>
+      <div class="radar-card">
+        <header><b>Perfil de movimento</b><span class="mono">exemplo · toque nos eixos</span></header>
+        <div class="radar" id="radar"></div>
+        <div class="radar-info" aria-live="polite" id="radar-info"><b>Força</b><p>Testes de força de pernas, quadril, tronco e ombros, comparando o lado direito com o esquerdo.</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="resposta">
+      <div class="sec__n"><span class="mono">02 O que você descobre</span><i></i></div>
+      <h2>Três respostas que você leva para casa.</h2>
+      <div class="ask">
+        <div><span class="mono">Pergunta 1</span><h3>Onde está o problema?</h3><p>A região, a estrutura envolvida e o que piora ou alivia a dor.</p></div>
+        <div><span class="mono">Pergunta 2</span><h3>Por que aconteceu?</h3><p>Fraqueza, falta de mobilidade, sobrecarga de treino ou o jeito de executar o movimento.</p></div>
+        <div><span class="mono">Pergunta 3</span><h3>O que fazer agora?</h3><p>Um plano por escrito, com frequência, exercícios e a data da próxima reavaliação.</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="protocolo">
+      <div class="sec__n"><span class="mono">03 Protocolo</span><i></i></div>
+      <h2>Do primeiro teste ao retorno.</h2>
+      <p class="lead">Cada etapa tem um objetivo e um registro. Nada de tratar no escuro.</p>
+      <ol class="proto">
+        <li class="done"><span class="mono">Etapa 1</span><h3>Conversa</h3><p>Histórico, rotina de treino e o que você quer voltar a fazer.</p></li>
+        <li class="done"><span class="mono">Etapa 2</span><h3>Testes</h3><p>Força, mobilidade, equilíbrio e testes específicos da sua queixa.</p></li>
+        <li class="done"><span class="mono">Etapa 3</span><h3>Laudo</h3><p>O resultado explicado em linguagem simples, com o perfil de movimento.</p></li>
+        <li><span class="mono">Etapa 4</span><h3>Tratamento</h3><p>Terapia manual, exercícios e orientação de carga para o treino.</p></li>
+        <li><span class="mono">Etapa 5</span><h3>Reavaliação</h3><p>Os mesmos testes de novo para decidir, com dados, a volta ao esporte.</p></li>
+      </ol>
+      <div class="proto-photo">
+        <figure><img src="../img/avaliacao.jpg" alt="Fisioterapeuta da Moov avaliando o equilíbrio de uma paciente apoiada na parede" loading="lazy"><figcaption class="mono">Teste de equilíbrio e controle do tornozelo</figcaption></figure>
+        <div class="sheet">
+          <b>Modelo da ficha de avaliação</b>
+          <dl>
+            <dt>Queixa</dt><dd>Dor no joelho direito ao correr</dd>
+            <dt>Modalidade</dt><dd>Corrida, 3 treinos por semana</dd>
+            <dt>Objetivo</dt><dd>Voltar a correr 10 km sem dor</dd>
+            <dt>Testes</dt><dd>Força de quadril e joelho, agachamento unipodal, mobilidade de tornozelo</dd>
+            <dt>Plano</dt><dd>2 sessões por semana e exercícios em casa</dd>
+            <dt>Reavaliação</dt><dd>Em 4 semanas</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="condicoes">
+      <div class="sec__n"><span class="mono">04 O que tratamos</span><i></i></div>
+      <h2>Cada queixa, um jeito de avaliar.</h2>
+      <p class="lead">Alguns dos casos mais comuns na clínica. Não encontrou o seu? Fale com a gente.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Tabela de condições tratadas">
+        <table>
+          <thead><tr><th scope="col">Condição</th><th scope="col">Como avaliamos</th><th scope="col">Como tratamos</th></tr></thead>
+          <tbody>
+            <tr><td data-l="Condição">Entorse de tornozelo</td><td data-l="Como avaliamos">Estabilidade, equilíbrio em uma perna e força de panturrilha</td><td data-l="Como tratamos">Controle de dor, exercícios de equilíbrio e retorno gradual ao salto</td></tr>
+            <tr><td data-l="Condição">Dor no joelho do corredor</td><td data-l="Como avaliamos">Força de quadril e joelho, agachamento unipodal e análise da passada</td><td data-l="Como tratamos">Fortalecimento, ajuste de carga de treino e orientação de corrida</td></tr>
+            <tr><td data-l="Condição">Lesão muscular</td><td data-l="Como avaliamos">Palpação, força e alongamento comparando os dois lados</td><td data-l="Como tratamos">Exercício progressivo até a força voltar ao nível do outro lado</td></tr>
+            <tr><td data-l="Condição">Dor lombar</td><td data-l="Como avaliamos">Mobilidade de coluna e quadril, força de tronco e hábitos do dia a dia</td><td data-l="Como tratamos">Terapia manual, exercício e pilates</td></tr>
+            <tr><td data-l="Condição">Dor no ombro do esporte</td><td data-l="Como avaliamos">Amplitude, força de rotadores e estabilidade da escápula</td><td data-l="Como tratamos">Reabilitação de ombro e ajuste dos exercícios do treino</td></tr>
+            <tr><td data-l="Condição">Pós-operatório de joelho (LCA)</td><td data-l="Como avaliamos">Amplitude, força e testes funcionais em cada fase</td><td data-l="Como tratamos">Protocolo por fases, do pós-cirúrgico até o retorno ao esporte</td></tr>
+            <tr><td data-l="Condição">Tendinopatias</td><td data-l="Como avaliamos">Dor com carga, força e volume de treino</td><td data-l="Como tratamos">Exercícios de carga progressiva e controle do treino</td></tr>
+            <tr><td data-l="Condição">Dor no pescoço</td><td data-l="Como avaliamos">Mobilidade cervical, postura de trabalho e força</td><td data-l="Como tratamos">Terapia manual, liberação miofascial e exercícios</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="modalidades">
+      <div class="sec__n"><span class="mono">05 Modalidades</span><i></i></div>
+      <h2>Quem treina, a gente entende.</h2>
+      <p class="lead">Conhecemos as exigências de cada esporte e montamos o tratamento para o seu gesto, não para um paciente genérico.</p>
+      <div class="chips">
+        <span>Corrida</span><span>Futsal e futebol</span><span>CrossFit</span><span>Musculação</span><span>Ciclismo</span><span>Vôlei</span><span>Beach tennis</span><span>Natação</span><span>Lutas</span><span>Tênis</span><span>Atletas de base</span><span>Quem quer começar a treinar</span>
+      </div>
+    </section>
+
+    <section class="sec" id="pilates">
+      <div class="sec__n"><span class="mono">06 Pilates e prevenção</span><i></i></div>
+      <div class="split">
+        <div>
+          <h2>Depois da alta, a gente não some.</h2>
+          <p class="lead">Pilates e treino de prevenção para manter o que foi conquistado e reduzir a chance de a lesão voltar.</p>
+          <ul class="ticks">
+            <li>Pilates com fisioterapeuta, em turmas pequenas ou individual</li>
+            <li>Programa de prevenção para corredores e praticantes de CrossFit</li>
+            <li>Reavaliação periódica com os mesmos testes</li>
+          </ul>
+        </div>
+        <figure><img src="../img/time.jpg" alt="A equipe de fisioterapeutas da Moov" loading="lazy" style="object-position:40% 40%"></figure>
+      </div>
+    </section>
+
+    <section class="sec" id="base">
+      <div class="sec__n"><span class="mono">07 Atletas de base</span><i></i></div>
+      <div class="split">
+        <figure><img src="../img/infantil.jpg" alt="Fisioterapeuta da Moov atendendo um jovem atleta de futsal" loading="lazy"></figure>
+        <div>
+          <h2>Para quem ainda está crescendo.</h2>
+          <p class="lead">Crianças e adolescentes que treinam têm dores e cuidados próprios da fase de crescimento. A gente avalia, trata e orienta a família e o treinador.</p>
+          <ul class="ticks">
+            <li>Dor no calcanhar e no joelho comuns em quem está crescendo</li>
+            <li>Orientação de carga de treino para a idade</li>
+            <li>Os pais acompanham toda a consulta</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="eventos">
+      <div class="sec__n"><span class="mono">08 Eventos</span><i></i></div>
+      <h2>Também na beira da quadra.</h2>
+      <div class="band">
+        <img src="../img/evento.jpg" alt="Fisioterapeuta da Moov atendendo um atleta durante um evento esportivo" loading="lazy">
+        <div class="band__txt">
+          <h3 style="font-size:28px">A equipe Moov no seu evento</h3>
+          <p>Corridas, torneios e campeonatos: atendimento aos atletas antes, durante e depois da prova. Organizadores podem solicitar um orçamento.</p>
+          <a class="btn btn--or" style="margin-top:18px" href="https://wa.me/5500000000000?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20da%20Moov%20para%20um%20evento">Pedir orçamento para evento</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="equipe">
+      <div class="sec__n"><span class="mono">09 Equipe</span><i></i></div>
+      <h2>Quem assina o seu laudo.</h2>
+      <div class="signs">
+        <article class="sign"><div class="sign__ph"><img src="../img/equipe-3.jpg" alt="Carlos Teixeira" loading="lazy"></div>
+          <div class="sign__line"><b>Carlos Teixeira</b><span class="mono">Fisioterapeuta · sócio fundador · CREFITO <span class="tbd">a informar</span></span></div>
+          <ul><li>Mestre em Ciências do Movimento (UNESP)</li><li>Formação completa em Pilates (Voll Pilates)</li><li>Manipulação miofascial (IDOT)</li></ul></article>
+        <article class="sign"><div class="sign__ph"><img src="../img/equipe-1.jpg" alt="Fisioterapeuta da Moov" loading="lazy"></div>
+          <div class="sign__line"><b class="tbd">Nome da fisioterapeuta</b><span class="mono">Fisioterapeuta · CREFITO <span class="tbd">a informar</span></span></div>
+          <ul><li class="tbd">Formação e especialidade a confirmar</li></ul></article>
+        <article class="sign"><div class="sign__ph"><img src="../img/equipe-2.jpg" alt="Fisioterapeuta da Moov" loading="lazy"></div>
+          <div class="sign__line"><b class="tbd">Nome do fisioterapeuta</b><span class="mono">Fisioterapeuta · CREFITO <span class="tbd">a informar</span></span></div>
+          <ul><li class="tbd">Formação e especialidade a confirmar</li></ul></article>
+      </div>
+    </section>
+
+    <section class="sec" id="consulta">
+      <div class="sec__n"><span class="mono">10 Primeira consulta</span><i></i></div>
+      <h2>O que levar no primeiro dia.</h2>
+      <div class="bring">
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16H6z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><b>Exames e laudos</b><p>Se tiver. Não é obrigatório.</p></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3l-4 4 3 2v12h10V9l3-2-4-4-2 2h-4z"/></svg><b>Roupa de treino</b><p>Para fazer os testes de movimento.</p></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18c3 0 4-2 6-2s3 2 6 2 4-1 4-1"/><path d="M6 14l2-8h8l2 8"/></svg><b>Seu tênis de treino</b><p>Principalmente se você corre.</p></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>Um tempo a mais</b><p>A avaliação é mais longa que uma sessão comum.</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="duvidas">
+      <div class="sec__n"><span class="mono">11 Dúvidas</span><i></i></div>
+      <h2>Perguntas frequentes.</h2>
+      <div class="faq">
+        <details><summary>Preciso de pedido médico?</summary><p>Não para a avaliação fisioterapêutica. Se você tiver exames ou laudos, traga na primeira consulta.</p></details>
+        <details><summary>Vocês só atendem atletas?</summary><p>Não. Atendemos quem pratica esporte em qualquer nível e quem só quer voltar a se mexer sem dor.</p></details>
+        <details><summary>Quanto tempo dura o tratamento?</summary><p>Depende da avaliação. Você sai da primeira consulta sabendo o plano e quando vamos reavaliar.</p></details>
+        <details><summary>Atendem convênio?</summary><p>A confirmar com a clínica.</p></details>
+        <details><summary>A Moov atende em eventos esportivos?</summary><p>Sim. Organizadores de corridas, torneios e campeonatos podem pedir um orçamento pelo WhatsApp.</p></details>
+        <details><summary>Crianças podem ser atendidas?</summary><p>Sim. Atendemos atletas de base, sempre com um responsável acompanhando a consulta.</p></details>
+      </div>
+    </section>
+
+    <section class="sec" id="agendar" style="border-bottom:0">
+      <div class="sec__n"><span class="mono">12 Agendar</span><i></i></div>
+      <h2>Marque sua avaliação.</h2>
+      <div class="book">
+        <form class="form" id="form">
+          <label for="f-nome">Seu nome</label><input id="f-nome" name="nome" autocomplete="name" required>
+          <label for="f-queixa">O que você está sentindo?</label>
+          <select id="f-queixa" name="queixa"><option>Dor ou lesão do esporte</option><option>Dor nas costas ou no pescoço</option><option>Pós-operatório</option><option>Quero fazer pilates</option><option>Avaliação para prevenir lesões</option><option>Atendimento para meu filho</option></select>
+          <label for="f-hora">Melhor período</label>
+          <select id="f-hora" name="periodo"><option>Manhã</option><option>Tarde</option><option>Noite</option></select>
+          <button class="btn btn--or" type="submit">Continuar no WhatsApp</button>
+          <small>Abrimos o WhatsApp com a sua mensagem pronta. Nada é enviado antes de você confirmar.</small>
+        </form>
+        <div class="info">
+          <div><span class="mono">Endereço</span><br><b>Endereço da clínica a informar</b></div>
+          <div><span class="mono">Horário</span><br><b>Horário de atendimento a informar</b></div>
+          <div><span class="mono">WhatsApp</span><br><b>(00) 00000-0000</b></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer><div class="foot"><img src="../img/logo.png" alt="Moov Fisioterapia e Performance" width="79" height="34"><span>Responsável técnico e CREFITO da clínica a informar</span><span>© 2026 Moov Fisioterapia e Performance</span></div></footer>
+<a class="wa" href="https://wa.me/5500000000000?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.1c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1a16 16 0 0 1-6.5-5.7c-.5-.7-1-1.7-1-2.6s.5-1.4.7-1.6c.2-.2.4-.3.6-.3h.4c.1 0 .3 0 .5.4l.7 1.7c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.7.8c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg></a>
+
+<script>
+(function(){
+  var axes=[["Força","Testes de força de pernas, quadril, tronco e ombros, comparando o lado direito com o esquerdo."],
+    ["Mobilidade","Quanto cada articulação se move: tornozelo, quadril, coluna e ombro."],
+    ["Equilíbrio","Controle do corpo apoiado em uma perna, parado e em movimento."],
+    ["Estabilidade","Capacidade de segurar a postura quando o movimento acelera, freia ou muda de direção."],
+    ["Resistência","Quantas repetições você mantém com boa técnica antes de cansar."],
+    ["Dor","Quando, onde e com que intensidade a dor aparece, para acompanhar a evolução."]];
+  var vals=[.82,.58,.7,.52,.76,.64],cx=210,cy=190,R=140,n=axes.length,ns="http://www.w3.org/2000/svg";
+  function pt(i,r){var a=-Math.PI/2+i*2*Math.PI/n;return [cx+r*Math.cos(a),cy+r*Math.sin(a)]}
+  var s='<svg viewBox="0 0 420 380" role="img" aria-label="Gráfico de exemplo do perfil de movimento com seis eixos">';
+  [.25,.5,.75,1].forEach(function(f){s+='<polygon class="g" points="'+axes.map(function(_,i){return pt(i,R*f).join(",")}).join(" ")+'"/>'});
+  axes.forEach(function(_,i){var p=pt(i,R);s+='<line class="ax" x1="'+cx+'" y1="'+cy+'" x2="'+p[0]+'" y2="'+p[1]+'"/>'});
+  s+='<polygon class="area" points="'+vals.map(function(v,i){return pt(i,R*v).join(",")}).join(" ")+'"/>';
+  vals.forEach(function(v,i){var p=pt(i,R*v);s+='<circle class="dot" cx="'+p[0]+'" cy="'+p[1]+'" r="5"/>'});
+  axes.forEach(function(a,i){var p=pt(i,R+26),anc=Math.abs(p[0]-cx)<5?"middle":(p[0]>cx?"start":"end");
+    s+='<text class="lbl'+(i?'':' on')+'" data-i="'+i+'" x="'+p[0]+'" y="'+(p[1]+5)+'" text-anchor="'+anc+'">'+a[0]+'</text>';
+    var h=pt(i,R+26);s+='<circle class="hit" tabindex="0" role="button" aria-label="'+a[0]+'" data-i="'+i+'" cx="'+h[0]+'" cy="'+h[1]+'" r="30"/>'});
+  s+='</svg>';
+  var box=document.getElementById('radar');box.innerHTML=s;
+  var info=document.getElementById('radar-info');
+  function pick(i){info.innerHTML='<b>'+axes[i][0]+'</b><p>'+axes[i][1]+'</p>';box.querySelectorAll('.lbl').forEach(function(l){l.classList.toggle('on',+l.dataset.i===i)})}
+  box.querySelectorAll('.hit').forEach(function(h){var i=+h.dataset.i;h.addEventListener('click',function(){pick(i)});h.addEventListener('mouseenter',function(){pick(i)});h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(i)}})});
+  var links=[].slice.call(document.querySelectorAll('.toc a'));
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-40% 0px -55% 0px'});
+  document.querySelectorAll('main section[id]').forEach(function(s){io.observe(s)});
+  document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();var f=e.target;
+    var msg='Olá, vim pelo site da Moov. Sou '+f.nome.value+'. Motivo: '+f.queixa.value+'. Melhor período: '+f.periodo.value+'.';
+    window.open('https://wa.me/5500000000000?text='+encodeURIComponent(msg),'_blank','noopener')});
+})();
+</script>
+<a href="../" style="position:fixed;left:16px;bottom:20px;z-index:40;background:#1C1D20;color:#fff;font:600 14px/1 system-ui,sans-serif;padding:12px 16px;border-radius:999px;text-decoration:none;box-shadow:0 10px 24px -10px rgba(0,0,0,.5)">← Ver as 3 opções</a>
+</body>
+</html>
